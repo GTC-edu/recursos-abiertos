@@ -1,4 +1,4 @@
-# Plantillas de GDD de Game Time Continuum
+# Plantillas de GDD
 
 Un Game Design Document o GDD reúne las decisiones necesarias para diseñar y producir un videojuego. Este recurso gratuito ayuda a estudiantes y estudios que empiezan a pensar su juego, registrar decisiones y comprobarlas mediante prototipos y pruebas con jugadores.
 
@@ -8,7 +8,7 @@ Empieza por la [guía de inicio](Markdown/00_Indice_y_Control/02_Guia_de_Inicio.
 
 - **Markdown**: plantillas editables y enlazadas para trabajar en un repositorio.
 - **Word**: los mismos documentos en formato Microsoft Word, organizados en las mismas carpetas para copiarlos a Google Drive.
-- **PERMISO_DE_USO.md**: autorización para utilizar, modificar y compartir las plantillas sin atribución.
+- **[PERMISO_DE_USO.md](../PERMISO_DE_USO.md)**: autorización para utilizar, modificar y compartir las plantillas sin atribución.
 
 Cada plantilla incluye su propósito, preguntas orientadoras, campos para tus respuestas y una comprobación final. Reemplaza los marcadores entre corchetes por decisiones de tu juego. Cuando todavía no sepas algo, registra la duda y la prueba que te permitirá resolverla.
 
@@ -22,6 +22,6 @@ Duplica las fichas que necesites por nivel, personaje, mecánica, sistema o entr
 
 ## Uso libre
 
-Puedes usar, copiar, modificar, traducir, compartir, redistribuir y vender estas plantillas, también dentro de proyectos comerciales. No tienes que mencionar a GTC ni conservar su nombre en tu copia. Consulta el [permiso de uso](PERMISO_DE_USO.md). Las plantillas se publican bajo [CC0 1.0 Universal](LICENSE) (dedicación al dominio público).
+Puedes usar, copiar, modificar, traducir, compartir, redistribuir y vender estas plantillas, también dentro de proyectos comerciales. No tienes que mencionar a GTC ni conservar su nombre en tu copia. Consulta el [permiso de uso](../PERMISO_DE_USO.md). Las plantillas se publican bajo [CC0 1.0 Universal](../LICENSE) (dedicación al dominio público).
 
 Edición de la plantilla: 1.0. La versión y la fecha de cada documento de tu juego las completa tu equipo.
