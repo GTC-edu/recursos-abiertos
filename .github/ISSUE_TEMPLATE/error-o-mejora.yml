@@ -1,0 +1,23 @@
+name: Error o mejora
+description: Algo está mal, confuso o se puede explicar mejor.
+labels: ["mejora"]
+body:
+  - type: input
+    id: archivo
+    attributes:
+      label: Archivo
+      description: Ruta o enlace al archivo. Ejemplo, gdd/Markdown/02_Game_Design/03_Mecanicas/Plantilla.md
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué encontraste
+      description: Copia la frase o describe la sección.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Qué propones
+      description: Opcional. Si ya tienes una redacción, pégala aquí.
