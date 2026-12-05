@@ -1,0 +1,29 @@
+name: Proponer un recurso
+description: Una plantilla, guía o kit que te sirvió y puede ayudar a otros equipos.
+labels: ["recurso nuevo"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Nombre del recurso
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué problema resuelve
+      description: Para quién es y en qué momento de un proyecto o evento se usa.
+    validations:
+      required: true
+  - type: textarea
+    id: experiencia
+    attributes:
+      label: Dónde lo usaste
+      description: Cuéntanos en qué equipo, clase o evento lo probaste y qué aprendiste.
+  - type: checkboxes
+    id: licencia
+    attributes:
+      label: Licencia
+      options:
+        - label: Puedo publicar este material y acepto dedicarlo al dominio público (CC0 1.0).
+          required: true

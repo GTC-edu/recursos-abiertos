@@ -1,0 +1,21 @@
+name: Cuéntanos cómo lo usaste
+description: Comparte cómo usaste un recurso en tu juego, clase o evento.
+labels: ["experiencia de uso"]
+body:
+  - type: input
+    id: recurso
+    attributes:
+      label: Recurso
+      description: Por ejemplo, plantillas de GDD o kit de game jam.
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Cómo lo usaste
+    validations:
+      required: true
+  - type: textarea
+    id: cambios
+    attributes:
+      label: Qué cambiarías
